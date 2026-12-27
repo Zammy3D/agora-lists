@@ -1,0 +1,49 @@
+# Agora role list. One player per line: Display Name, role
+# Copy each name from the VRChat profile and paste it. Do not type it by hand.
+# Lines that start with "# " do nothing. The examples below are such lines.
+# DJs are not in this list: staff give that role in the world, for the night.
+
+# Owners
+vaиta, owner
+
+# Staff
+# Example Name, staff
+# Example Name, staff, dealer
+Boo_Ghost, staff
+CandySnow, staff
+Cybïl, staff
+Drago 愛, staff
+Dyggys, staff
+ᴴᴱᴸᴸᴬᴮᴸᴵᴺᴰ, staff
+Hexic_vrc, staff
+Kitsune~senpai, staff
+RocaFlocaFlame, staff
+SC_BLITZKRIEGER, staff
+slicerrrrr, staff
+SyanideByte, staff
+TheIllusionJedi, staff
+ThePanda_Reaper, staff
+vashy?, staff
+xPratz ツ, staff
+Zᴀᴍ̐, staff
+
+# Dealers
+# Example Name, dealer
+
+# Partners: the same rooms as VIP, and the title PARTNER. They are not on the supporters' board.
+# Some Partner, partner
+# Some Partner, partner, dealer
+-AyeJayy-, partner
+_Jocie_, partner
+DJ CuteNessa, partner
+Ethanmeister, partner
+Fox ®, partner
+Poolio818, partner
+Vii_R, partner
+ᴋᴀʀɪɴᴀ ღ, partner
+Ꝅyle ☺, partner
+
+# VIP supporters. These names are on the supporters' board in the world.
+# Example Name, vip
+# Example Name, vip, dealer
+Norse Horse, vip
