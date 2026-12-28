@@ -10,12 +10,20 @@ One player per line, with the exact VRChat display name:
 
 | Role | Gives |
 |---|---|
-| `owner`, `staff` | Everything, including the staff menu |
+| `owner`, `co owner`, `architect`, `staff` | Everything, including the staff menu |
 | `partner` | VIP areas and the PARTNER title |
 | `vip` | VIP areas and a place on the supporters' board |
 | `dealer` | The card table |
 
 DJs are not listed here. Staff give that role in the world, for the night.
+
+## Gifts: [`gifts.txt`](gifts.txt)
+
+Hours and titles for one player or for everyone, taken in the world with CLAIM on the icon panel:
+
+    number | Display Name | +10h, STAR LORD
+
+Each gift has its own number, which is never used again.
 
 ## Spin the Wheel: [`wheel.txt`](wheel.txt)
 

@@ -1,0 +1,10 @@
+# Gifts. The player takes them in the world with CLAIM on the icon panel, each gift once.
+# One gift per line: number | exact display name, or everyone | things, with commas between them
+# Things: +10h    10 hours more
+#         =120h   at least 120 hours in total, to give lost hours back
+#         a title that can be earned, such as STAR LORD, MOON BEAM, BETA TESTER, MUSHROOM
+# Each gift gets the next free number. Never use a number twice, not even after its line is gone.
+# Roles such as staff or vip do not belong here, they stand in roles.txt.
+#
+# Example: 1 | Display Name | +10h, BETA TESTER
+

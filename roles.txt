@@ -6,6 +6,10 @@
 # Owners
 vaиta, owner
 
+# Co owner and architect. Both also stand under Staff.
+RocaFlocaFlame, co owner
+Zᴀᴍ̐, architect
+
 # Staff
 # Example Name, staff
 # Example Name, staff, dealer
